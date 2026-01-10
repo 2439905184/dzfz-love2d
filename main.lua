@@ -37,3 +37,10 @@ function love.wheelmoved(x,y)
 		rotation_deg = rotation_deg -20
 	end
 end
+
+function love.keypressed(key,scancode,isrepeat)
+	if key == "r" then
+		times = 0
+		love.filesystem.write("data.txt",times)
+	end
+end
